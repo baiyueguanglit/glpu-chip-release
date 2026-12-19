@@ -1,0 +1,10 @@
+{
+  "distribution": "glpu-runtime-1.0.0-binary",
+  "jar": "glpu-runtime-1.0.0.jar",
+  "jarSha256": "465aba76b64b335be8a4f6a7bd420aef7a84da8e764bee551e04d3b87a2b2ae2",
+  "signing": "jarsigner",
+  "keyAlias": "glpu",
+  "certSha256": "5A:76:A4:C7:73:DC:36:58:3F:98:85:36:52:1F:BF:76:92:49:F1:40:85:BC:BF:24:A2:BB:C0:C8:A7:23:20:87",
+  "debugInfo": "stripped(-g:none)",
+  "verifyCommand": "jarsigner -verify glpu-runtime-1.0.0.jar"
+}

@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+SELF_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ROOT_DIR="$(cd "$SELF_DIR/.." && pwd)"
+JAR=""
+LIB=""
+for base in "${GLPU_RUNTIME_HOME:-}" "/opt/glpu" "$ROOT_DIR" "$ROOT_DIR/dist/glpu-runtime-1.0.0" "$ROOT_DIR/target"; do
+  [ -z "$base" ] && continue
+  for j in "$base/glpu-runtime-1.0.0.jar" "$base/glpu-runtime.jar"; do
+    if [ -f "$j" ]; then JAR="$j"; LIB="$(dirname "$j")/lib"; break 2; fi
+  done
+done
+if [ -z "$JAR" ]; then
+  echo "glpu: glpu-runtime jar not found (set GLPU_RUNTIME_HOME)" >&2
+  exit 127
+fi
+exec java ${GLPU_JAVA_OPTS:-} -cp "$JAR:$LIB/*" com.aichain.glpu.GlpuMain "$@"

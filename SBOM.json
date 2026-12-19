@@ -1,0 +1,90 @@
+{
+  "bomFormat": "GLPU-SBOM-1.0",
+  "specVersion": "1.0",
+  "metadata": {
+    "product": "GLPU-2606 频序算力芯片",
+    "name": "glpu-runtime",
+    "version": "1.0.0",
+    "abiVersion": "glpu-abi-1.0",
+    "componentCount": 11
+  },
+  "components": [
+    {
+      "name": "README.md",
+      "type": "file",
+      "version": "1.0.0",
+      "size": 3459,
+      "sha256": "116eeeb8379f6836bc9649487a6f87719a9e2857670b715d1713fe7dae04de6b"
+    },
+    {
+      "name": "SIGNATURE.json",
+      "type": "file",
+      "version": "1.0.0",
+      "size": 430,
+      "sha256": "272b24f10484df934652745118f30605a5543f558ee8bd0943248b2fb0d86fbe"
+    },
+    {
+      "name": "bin/glpu",
+      "type": "file",
+      "version": "1.0.0",
+      "size": 640,
+      "sha256": "fd86460fb88a1c919076ff43a87cce93f57ba9749b88748d1195d4a4fd32eabe"
+    },
+    {
+      "name": "config/glpu.env.example",
+      "type": "file",
+      "version": "1.0.0",
+      "size": 876,
+      "sha256": "021707b519b6252c364c4d7aada1f97fc16907ae8f11edc5117af7d5ea3e15fc"
+    },
+    {
+      "name": "glpu-runtime-1.0.0.jar",
+      "type": "jar",
+      "version": "1.0.0",
+      "size": 249150,
+      "sha256": "465aba76b64b335be8a4f6a7bd420aef7a84da8e764bee551e04d3b87a2b2ae2"
+    },
+    {
+      "name": "lib/jackson-annotations-2.17.1.jar",
+      "type": "jar",
+      "version": "1.0.0",
+      "size": 78491,
+      "sha256": "fccad82e13172c0e4384db71577219c9b8631c0820f4b18daaa57016fb661c76"
+    },
+    {
+      "name": "lib/jackson-core-2.17.1.jar",
+      "type": "jar",
+      "version": "1.0.0",
+      "size": 581860,
+      "sha256": "ddb26c8a1f1a84535e8213c48b35b253370434e3287b3cf15777856fc4e58ce6"
+    },
+    {
+      "name": "lib/jackson-databind-2.17.1.jar",
+      "type": "jar",
+      "version": "1.0.0",
+      "size": 1649385,
+      "sha256": "b6ca2f7d5b1ab245cec5495ec339773d2d90554c48592590673fb18f4400a948"
+    },
+    {
+      "name": "lib/slf4j-api-2.0.13.jar",
+      "type": "jar",
+      "version": "1.0.0",
+      "size": 68605,
+      "sha256": "e7c2a48e8515ba1f49fa637d57b4e2f590b3f5bd97407ac699c3aa5efb1204a9"
+    },
+    {
+      "name": "lib/slf4j-simple-2.0.9.jar",
+      "type": "jar",
+      "version": "1.0.0",
+      "size": 16073,
+      "sha256": "71f9c6de6dbaec2d10caa303faf08c5e749be53b242896c64c96b7c6bb6d62dc"
+    },
+    {
+      "name": "sdk/wheels/glpu_chip-1.0.0-py3-none-any.whl",
+      "type": "file",
+      "version": "1.0.0",
+      "size": 30565,
+      "sha256": "99d24ed86be29969f95a332bb93a2c947481f9e19e19f1b65b2a88d2c2bd1a75"
+    }
+  ]
+}
